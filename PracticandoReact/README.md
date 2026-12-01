@@ -27,8 +27,6 @@ En todo este proceso me apoyé en videos de YouTube y un poco de IA para ir reso
 
 ## Funcionalidades por ejercicio y archivos
 
-## Funcionalidades por ejercicio y archivos
-
 ### Ejercicio 1 — Datos iniciales y funciones auxiliares
 
 1. **¿Qué hace esta funcionalidad y en qué archivos está?** Define los seis materiales recuperados iniciales con categorías, ubicación y estado de reserva en `src/data/materiales.js`, y declara las tres funciones auxiliares (describir ubicación, comprobar disponibilidad y normalizar texto) en `src/utils/materiales.js`, usándose en los componentes y en `src/App.jsx` para evitar duplicar lógica.
